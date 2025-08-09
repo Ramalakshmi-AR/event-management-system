@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FunnerEvents</title>
+     <link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <style>
+        body{
+            background-color:white;
+            font-family: 'Poppins';
+            font-size: 26px;
+        }
+        
+        .navbar{
+            display:flex;
+           width:100%;
+            flex-direction:row;
+            background-color: #3D0A2F;
+            align-content: center;
+            justify-content: space-between;
+            padding: 8px;
+            font-size: 22px;
+            border: none;
+             }
+        a{
+          margin-top: 40px;
+            text-decoration: none;
+             padding: 8px 4px;
+            color:white;
+            align-items: center;
+        }
+
+
+        a:hover{
+          color:green;
+        }
+
+        .logo{
+            width:130px;
+            height:130px;
+        }
+
+        .hero{
+          display: flex;
+          top:60px;
+          position:relative;
+
+        }
+        .text
+        {
+          position:absolute;
+          top:200px;
+          left:10px;
+          color:white;
+          font-weight: bold;
+        }
+ 
+        .btn{
+          position: absolute;
+          right: 10px;
+          top:260px;
+          width: 200px;
+          height:40px;
+          border:none;
+          font-size: 24px;
+          border-radius: 18px;
+          background-color: white;
+          color:#3D0A2F;
+          font-weight: bold;
+        }
+
+
+        .flex-container{
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 120px;
+      max-width: 1000px;
+      margin: 10px ;
+     
+    }
+
+     .flex-container1{
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 140px;
+      max-width: 1000px;
+      margin: 20px auto ;
+      padding: 50px 0;
+    }
+
+    .flex-container2{
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 40px;
+      max-width: 1000px;
+      margin: 10px ;
+     
+     
+    }
+
+     .flex-container3{
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 50px;
+      max-width: 1000px;
+      margin: 20px auto ;
+      padding: 50px 0;
+    }
+
+    .flex-container4{
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 30px;
+      max-width: 1000px;
+      margin: 20px auto ;
+      padding: 50px 0;
+    }
+
+    .picture{
+      display:flex;
+      width:300px;
+      height:200px;
+      border-radius: 18px;
+    }
+    .picture1{
+      display:flex;
+      width:150px;
+      height:150px;
+      border-radius: 18px;
+    }
+
+    .partner {
+      display: flex;
+      flex-direction: column;
+       justify-content: space-between;
+            align-items: center;
+           
+    }
+
+    
+    .icon{
+      width:80px;
+      height:80px;
+    }
+    .label {
+      font-size: 20px;
+      margin-top: 5px;
+      font-weight: bold;
+      color:#3D0A2F;
+       text-align: center;
+    }
+
+
+    .grid-container{
+      display:grid;
+      grid-template-columns: repeat(3,1fr);
+      grid-template-areas:"left center right";
+
+
+    }
+
+    .left{
+      display:grid;
+      grid-area:left;
+      width:30%;
+      height:100vh;
+      flex-direction: column;
+      row-gap: 30px;
+    }
+
+    .center{
+      display:grid;
+      grid-area:center;
+      width:40%;
+      height:100vh;
+      flex-direction: column;
+      row-gap: 30px;
+    }
+    .right{
+      display:grid;
+      grid-area:right;
+      width:30%;
+      height:100vh;
+      flex-direction: column;
+      row-gap:30px;
+    }
+
+    .card{
+      display:card;
+      width: 350px;
+      height:220px;
+       background-color: #b5a4b4;
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+      font-size: 16px;
+    }
+
+
+    .olympiad{
+      display:flex;
+      width:400px;
+      height:300px;
+      border-radius:200px ;
+    }
+
+    .meeting{
+      display:flex;
+      width:400px;
+      height:300px;
+       box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .heading{
+      text-align: center;
+      font-size: 36px;
+      color:#3D0A2F;
+      font-weight: bolder;
+    }
+
+      .gallery {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr); 
+      grid-template-rows: repeat(3, 200px); 
+      row-gap: 20px;
+    }
+
+    .gallery img {
+      
+      object-fit: cover;
+      border-radius: 8px;
+     
+    }
+    .pic{
+      display:flex;
+      flex-direction: row;
+      position: relative;
+    }
+    
+    /* .pic > .pic1{
+      position: absolute;
+      top:490px;
+      margin-right: 5px;
+    } */
+     .pic2 {
+      position: relative;
+     }
+
+    .pic1 > .pic1{
+      position: absolute;
+      top:490px;
+     }
+
+     .testimonial-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 0 30px 50px;
+    }
+
+    .testimonial-card {
+      background-color: #d8bfd8;
+      border-radius: 25px;
+      max-width: 320px;
+      padding: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .testimonial-card img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+
+    .testimonial-author {
+      font-size: 18px;
+     
+      margin: 10px;
+    }
+
+    
+
+    .testimonial-title {
+      font-weight: bold;
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .testimonial-text {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+    .img-text{
+      display:flex;
+      flex-direction: row;
+    }
+
+    @media (max-width: 768px) {
+      .testimonial-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+
+ h2 {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 28px;
+      color: #4c1149;
+    }
+
+    .faq-section {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .faq-item {
+      background-color: #d8bfd8;
+      border-radius: 15px;
+      margin-bottom: 15px;
+      padding: 15px 20px;
+      position: relative;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .faq-question {
+      font-weight: bold;
+      font-size: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .faq-answer {
+      font-size: 22px;
+      margin-top: 10px;
+      display: none;
+    }
+
+    .faq-item.active .faq-answer {
+      display: block;
+    }
+
+    .faq-toggle {
+      font-size: 22px;
+      font-weight: bold;
+      background: linear-gradient(135deg, #a64ca6, #800080);
+      color: white;
+      width: 25px;
+      height: 25px;
+      border-radius: 50%;
+      text-align: center;
+      line-height: 25px;
+      cursor: pointer;
+    }
+.footer {
+  
+  background-color:#3D0A2F;
+  color: white;
+  height:50vh;
+  width: 100%;
+  /* padding: 40px 20px 0; */
+}
+
+.footer-container {
+ display:grid;
+  grid-template-columns: repeat(5,1fr);
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-around;
+  text-align: left;
+
+}
+.footer-column{
+  display:flex;
+  flex-direction: column;
+  line-height: normal;
+  font-size: 20px;
+}
+
+.footer-image{
+  /* display: flex; */
+  margin-top: 10px;
+  height:250px;
+  width: 150px;
+  gap:5px;
+}
+.social-icons {
+  margin-top: 10px;
+}
+
+.social-icons a {
+  
+  color: white;
+  margin-right: 10px;
+}
+
+
+
+.search{
+  width: 350px;
+  height:50px;
+  margin-top:40px;
+  border:2px solid white;
+  background-color: #3D0A2F;
+  color:white;
+  border-radius: 18px;
+   padding: 12px 16px;
+   font-size: 22px;
+}
+     
+
+     th,td{
+      min-width:200px;
+      min-height:100px;
+      
+     }
+     th{
+      text-align: left;
+      color:red;
+      font-size: 26px;
+     }
+     .text-color{
+      color:black;
+     }
+
+     @media (max-width: 768px) {
+  body {
+    font-size: 18px;
+    padding: 30px;
+  }
+
+  .navbar, .flex-container, .flex-container2, .flex-container2, .center, .right, .flex-container4, .gallery, .testimonial-container,.footer, .flex-container1,.flex-container3{
+    display:flex;
+    flex-direction: column;
+    row-gap: 40px;
+  }
+
+  .grid-container{
+    grid-template-rows: 1fr;
+    grid-template-areas: 
+                        "left"
+                        "center"
+                        "right";
+  }
+ 
+  .hero{
+    width:500px;
+    height:300px;
+  }
+  .text{
+    font-size: 12px;
+    top:1200px;
+    left:50px;
+  }
+
+   .message{
+    height:40vh;
+  }
+  .vac{
+    display: flex;
+    flex-direction: column;
+    width:400px;
+    height:150vh;
+  }
+}
+
+.toggle-container {
+      display: inline-flex;
+      background-color: white;
+      border-radius: 25px;
+      overflow: hidden;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+
+    .toggle-option {
+      padding: 10px 30px;
+      cursor: pointer;
+      font-weight: bold;
+      color: #000;
+      transition: 0.3s;
+    }
+
+    .active1 {
+      background-color: red;
+      color: white;
+      border-radius: 25px 0 0 25px;
+    }
+
+    .toggle-option:last-child.active {
+      border-radius: 0 25px 25px 0;
+    }
+    .navbar {
+   display: flex;
+   border-radius: 18px;
+  padding: 10px;
+}
+.navbar>a:hover{
+  color:red;
+}
+.navbar .active{
+  color:rgb(6, 168, 6);
+}
+.left,.center,.right{
+  display:flex;
+  
+
+}
+
+        </style>
+</head>
+<body>
+   
+    <div class="header">        
+            <div class="navbar">
+                <img src="purple1.jpeg" class="logo">
+                 <a href="home.html" class="active">Home</a> 
+                <a href="event.html">Events</a> 
+                <a href="about.html" >About Us</a> 
+                <a href="vendor.html">Become a Vendor</a> 
+                <a href="contact.html">Contact Us</a>
+                <input type="search" class="search" placeholder="Search..."/>
+                <a href="login.html"><i class='far fa-user-circle' style='font-size:36px; color:white; margin-top: 5px;'></i></a>
+                   
+            </div>
+    </div>
+
+    <div>
+        <img src="Garden.jpg" class="hero">
+        <p class="text"> Crafting<br>Moments...<br>Creating...<br>Memories...</p>
+        <button type="button" value="submit" class="btn">Book a Call</button></div><br><br>
+
+<p class="heading">"Crafting Excellence with our Trusted Partners"</p>
+<div class="flex-container">
+     <div class="partner">
+      <img src="beauty.png" class="icon">
+      <div class="label">Beauty</div>
+    </div>
+    <div class="partner">
+      <img src="saloon.png" class="icon">
+      <div class="label">Saloon</div>
+    </div>
+    <div class="partner">
+      <img src="catering.jpg" class="icon">
+      <div class="label">Catering</div>
+    </div>
+    <div class="partner">
+      <img src="transport.png" class="icon">
+      <div class="label">Transportation</div>
+    </div>
+    <div class="partner">
+      <img src="florist.png" class="icon">
+      <div class="label">Florist</div>
+    </div>
+    <div class="partner">
+     <img src="officiant.jpg" class="icon">
+      <div class="label">Officiants</div>
+    </div></div>
+    <div class="flex-container1">
+    <div class="partner">
+      <img src="handshake.png" class="icon">
+      <div class="label">Rental</div>
+    </div>
+    <div class="partner">
+      <img src="venue.png" class="icon">
+      <div class="label">Venues</div>
+    </div>
+    <div class="partner">
+     <img src="photo.png" class="icon">
+      <div class="label">Photography</div>
+    </div>
+    <div class="partner">
+      <img src="jewelry.jpg" class="icon">
+      <div class="label">Jewellery</div>
+    </div>
+    <div class="partner">
+      <img src="cake.png" class="icon">
+      <div class="label">Cake</div>
+    </div>
+    </div>
+
+
+    <p class="heading">"Why work with Funner"</p>
+    <div class="grid-container">
+      <div class="left">
+        <div class="card">
+          <h3>.Experience That Speaks Volumes</h3>
+        <p>With years of hands-on experience in managing corporate events, weddings, festivals, and private parties, we know what it takes to turn any vision into a seamless and unforgettable reality.</p>
+      </div>
+
+      <div class="card">
+        <h3>Creative & Customized Solutions</h3>
+        <p>No two events are the same. We work closely with our clients to design tailored experiences that reflect their goals, themes, and budgets—down to the smallest detail.</p>
+      </div>
+
+       <div class="card">
+        <h3>.Reliable Team of Professionals</h3>
+        <p>Our team is made up of passionate planners, creative designers, and logistical experts dedicated to executing flawless events. We pride ourselves on professionalism, punctuality, and clear communication.</p>
+      </div>
+    </div>
+
+    <div class="center">
+      <div class="image">
+        <img src="olympia-.jpg" alt="olympiad" class="olympiad">
+        </div>
+        <div class="image">
+        <img src="fe-30.jpg" alt="meeting" class="meeting">
+        </div>
+        </div>
+
+        <div class="right">
+          <div class="card">
+          <h3>End-to-End Service</h3>
+        <p>From concept to cleanup, we handle everything. Our all-inclusive event management services cover planning, logistics, vendor coordination, on-site management, and more—so you can relax and enjoy the moment.</p>
+      </div>
+
+      <div class="card">
+        <h3>Proven Track Record</h3>
+        <p>With a portfolio of successful events and glowing client testimonials, we’ve earned a reputation for exceeding expectations and delivering memorable experiences every time.</p>
+      </div>
+
+     
+      <div class="card">
+        <h3>Stress-Free Execution</h3>
+        <p>Let us take the pressure off. We manage the chaos behind the scenes, so you can focus on what matters most—your guests and your occasion.</p>
+      </div>
+    </div>
+    </div><br><br><br><br><br><br><br><br>
+
+    <p class="heading">"Moment that we create, where Every Detail Tells a story"<p>
+
+    <div class="flex-container2">
+     <div class="event">
+      <img src="location.jpg" class="picture">
+      <div class="label">Corporate Event</div>
+    </div>
+    <div class="event">
+      <img src="decor6.jfif" class="picture">
+      <div class="label">wedding Event</div>
+    </div>
+    <div class="event">
+      <img src="decor4.jpeg" class="picture">
+      <div class="label">Sports Event</div>
+    </div>
+    <div class="event">
+      <img src="Holi.jpg" class="picture">
+      <div class="label">Religious Festive Event</div>
+    </div>
+    </div>
+    <div class="flex-container3">
+    <div class="event">
+      <img src="entertainment.jpg" class="picture">
+      <div class="label">Entertainment Event</div>
+    </div>
+    
+    <div class="event">
+      <img src="EPN.jpg" class="picture">
+      <div class="label">Technology Event</div>
+    </div>
+    <div class="event">
+      <img src="ballons2.jpg" class="picture">
+      <div class="label">Exclusive Balloon Event</div>
+    </div>
+    </div><br>
+
+
+    <p class="heading">"where Creativity Meets Professionalism"
+      <div class="flex-container4">
+     <div class="event">
+      <img src="calender.png" class="picture1">
+      <div class="label">500+<br>Events Done</div>
+    </div>
+    <div class="event">
+      <img src="happycustomer.jpg" class="picture1">
+      <div class="label">600+<br>Happy clients</div>
+    </div>
+    <div class="event">
+      <img src="jewelry.jpg" class="picture1">
+      <div class="label">200+<br>Wedding Event Done</div>
+    </div>
+    <div class="event">
+      <img src="images5.png" class="picture1">
+      <div class="label">260+<br>Corporate Event Done</div>
+    </div>
+    <div class="event">
+      <img src="employees.jpg" class="picture1">
+      <div class="label">100+<br>Happy Employees</div>
+    </div>
+    </div>
+
+    <p class="heading">"Legacy of Memorable Moments"</p>
+
+   <div class="gallery">
+    <img src="balloons.jpg" alt="Image 1"  style="width: 300px; height: 750px;">
+    <img src="decor3.jpg" alt="Image 2" style="width: 250px; height: 260px;">
+    <img src="copper.jpg" alt="Image 3" style="width: 400px; height: 230px;">
+    <img src="images (1).jfif" alt="Image 4" style="width: 270px; height: 430px;">
+    <img src="">
+    <img src="" alt="">
+    <img src="event.jpg" alt="Image 6" style="width: 250px; height: 260px;" alt="Image 7">
+    <div class="pic" ><img src="Corporate.jpg" alt="Image 8" style="width: 250px; height: 520px;">
+      <img src="arch.jpg" style="width: 150px; height: 190px;">
+    </div>
+    <img src="" alt="" >
+    <img src="" alt="">
+    <img src="" alt="">
+    <img src="Corporate3.jpg" alt="Image 12" style="width: 250px; height: 260px;">
+     <img src="" alt="" class="pic2">
+    <img src="birthday.jpg" class="pic1" style="width: 270px; height: 270px;" alt="Image 15">
+    <img src="" alt="">
+    
+    
+  </div>
+  <br><br><br>
+     
+  <p class="heading">“Voices of Celebration, Powered by Us”<br>
+  Because Happy Clients are Our Best Achievement ”</p>
+
+  <div class="testimonial-container">
+    <div class="testimonial-card">
+       <div class="img-text"><img src="men1.jpg" alt="John Peter">
+      <p class="testimonial-author">John Peter<br>
+      Bangalore, India</p></div>
+      <p class="testimonial-title">"Our Dream Wedding Come True"</p>
+      <p class="testimonial-text">"The team turned our vision into reality. Everything was so seamless—from the décor to the schedule. We didn’t have to worry about a thing!"</p>
+    </div>
+
+    <div class="testimonial-card">
+      <div class="img-text"><img src="men2.jpg" alt="Bernander">
+      <p class="testimonial-author">bernanderr<br>
+      Kerala, India</p></div>
+      <p class="testimonial-title">"Professional and Reliable"</p>
+      <p class="testimonial-text">"We’ve worked with several planners before, but this team stands out. Their coordination for our annual gala exceeded expectations."</p>
+    </div>
+
+    <div class="testimonial-card">
+     <div class="img-text"><img src="women.jpg" alt="Raveena">
+      <p class="testimonial-author">Raveena<br>
+      Chennai, India</p></div> 
+      <p class="testimonial-title">"Flawless Execution!"</p>
+      <p class="testimonial-text">"From start to finish, the event was perfectly managed. The attention to detail, professional team, and creative touch made our corporate retreat unforgettable."</p>
+    </div>
+  </div>
+       
+  <h2>“Everything You Need To Know <br> About Funner Events”</h2>
+
+  <div class="faq-section">
+
+    <div class="faq-item active">
+      <div class="faq-question">
+        <span>Can you work with our budget?</span>
+        <span class="faq-toggle">−</span>
+      </div>
+      <div class="faq-answer">
+        Yes. We aim to create memorable experiences at various budget levels. During our initial consultation, we’ll discuss your budget and suggest options that maximize value.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">
+        <span>How far in advance should I book your services?</span>
+        <span class="faq-toggle">+</span>
+      </div>
+      <div class="faq-answer">
+        Minimum 3-4 months before you need to book our system, because last minute booking maybe unavailale
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">
+        <span>Do you handle vendor coordination?</span>
+        <span class="faq-toggle">+</span>
+      </div>
+      <div class="faq-answer">
+        Yes, we coordinate with all vendors to ensure seamless communication and flawless execution for your event.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">
+        <span>Do you offer customizable event packages?</span>
+        <span class="faq-toggle">+</span>
+      </div>
+      <div class="faq-answer">
+        Surely! All our packages are customizable to meet your specific needs, preferences, and budget.
+      </div>
+    </div>
+
+  </div>
+     
+      
+  
+ <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <img src="purple1.jpeg" class="logo"></div>
+    <div class="footer-column">
+     
+      
+       <p>Home<br>
+        <a href="events.html">Events</a><br>
+        Become a Vector<br>
+        About US<br>
+        Contact Us<br>
+       </p>
+      
+      
+    </div>
+
+    <div class="footer-column">
+     
+      <p> Our Services<br>
+        Wedding Events<br>
+        Corporate Events<br>
+        Entertainment Events<br>
+        Sports Events<br>
+        All Type of Family Events<br></p>
+     
+       
+      
+    </div>
+
+    <div class="footer-column">
+      <img src="decor5.jpg" class="footer-image">
+      </div>
+
+    <div class="footer-column">
+     
+      
+       <p> <strong>Contact:</strong><br>
+        21,Amman nagar,<br>
+        RMK Road,Karur<br>
+        Phone: +9215589098<br>
+        E-Mail: FunnerEvent.in<br>
+        Get in Touch<br></p>
+        <div class="social-icons">
+          <i class="fa fa-whatsapp" style="font-size:36px; background-color:green" ></i>
+        <i class="fab fa-facebook fa-2x" style="font-size:36px; background-color:blue"></i>
+        <i class="fab fa-youtube fa-2x" style="font-size:36px; background-color:red"></i>
+        <i class="fab fa-instagram fa-2x" style="font-size:36px; background-image:linear-gradient(yellow,red,purple)"></i>
+      </div>
+      
+    </div>
+    </div>
+    </div>
+</footer>
+
+<script>
+ const faqItems = document.querySelectorAll('.faq-item');
+
+    faqItems.forEach(item => {
+      item.addEventListener('click', () => {
+        // Close all items
+        faqItems.forEach(el => {
+          if (el !== item) {
+            el.classList.remove('active');
+            el.querySelector('.faq-toggle').textContent = '+';
+          }
+        });
+
+        // Toggle current item
+        item.classList.toggle('active');
+        const toggle = item.querySelector('.faq-toggle');
+        toggle.textContent = item.classList.contains('active') ? '−' : '+';
+      });
+    });
+  </script>
+
+  
+</body>
+</html>
